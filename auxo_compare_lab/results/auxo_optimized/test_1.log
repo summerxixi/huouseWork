@@ -1,0 +1,51 @@
+File: datas/data_1e4.txt
+  Edges: 10000
+  Avg insert time (us): 3.9411
+  Avg edge query time (us): 0.0794
+  Sampled nodes (20) for degree queries
+  Avg indegree query time (us): 0.05
+  Avg outdegree query time (us): 0
+File: datas/data_1e5.txt
+  Edges: 100000
+  Avg insert time (us): 0.95364
+  Avg edge query time (us): 0.02359
+  Sampled nodes (200) for degree queries
+  Avg indegree query time (us): 0.26
+  Avg outdegree query time (us): 0.045
+File: datas/data_1e6.txt
+  Edges: 1000000
+  Avg insert time (us): 1.16183
+  Avg edge query time (us): 0.027729
+  Sampled nodes (1999) for degree queries
+  Avg indegree query time (us): 0.449225
+  Avg outdegree query time (us): 0.298149
+File: datas/data_skew.txt
+  Edges: 1000000
+  Avg insert time (us): 1.06212
+  Avg edge query time (us): 0.025021
+  Sampled nodes (1910) for degree queries
+  Avg indegree query time (us): 2.86073
+  Avg outdegree query time (us): 2.79005
+	Command being timed: "./pet2_main --test 1"
+	User time (seconds): 4.40
+	System time (seconds): 0.13
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 145900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45931
+	Voluntary context switches: 107
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 62296
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

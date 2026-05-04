@@ -1,0 +1,36 @@
+Loaded 1096440 edges from datas/rawdata.txt
+  Total insert time (us): 3239950 average per edge (us): 2.95497
+Edge queries from datas/edgeQueryTest.txt: total=242976 found=242976 correct=242976
+  Total query time (us): 6666 average per query (us): 0.0274348
+Node in-degree queries from datas/nodeInQueryTest.txt: total=25212 found=25212 correct=25212
+  Total query time (us): 1005 average per query (us): 0.039862
+Node out-degree queries from datas/nodeOutQueryTest.txt: total=25089 found=25089 correct=25089
+  Total query time (us): 743 average per query (us): 0.0296146
+PET summary:
+Leaf count: 211
+Average load factor: 0.1163
+Memory used: 26051168 bytes
+Theoretical payload memory: 4173245 bytes
+	Command being timed: "./pet2_main --parallel 1 --test 4"
+	User time (seconds): 3.32
+	System time (seconds): 0.04
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 64612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34653
+	Voluntary context switches: 16
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

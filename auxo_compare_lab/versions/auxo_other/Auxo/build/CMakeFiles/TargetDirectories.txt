@@ -1,0 +1,5 @@
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_other/Auxo/build/CMakeFiles/edit_cache.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_other/Auxo/build/CMakeFiles/rebuild_cache.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_other/Auxo/build/src/CMakeFiles/main.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_other/Auxo/build/src/CMakeFiles/edit_cache.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_other/Auxo/build/src/CMakeFiles/rebuild_cache.dir

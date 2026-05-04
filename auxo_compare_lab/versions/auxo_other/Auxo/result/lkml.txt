@@ -1,0 +1,9 @@
+The over all throughput of Auxo: 738946/s
+The over all throughput of proportional Auxo: 635022/s
+The over all throughput of GSS_Chain: 326511/s
+
+-----------------------------------------------------------------------------------
+
+The consumed memory of fingerprints for Auxo: 1.83781 M
+The consumed memory of fingerprints for proportional Auxo: 1.10362 M
+The consumed memory of fingerprints for GSS_Chain: 0.953674 M

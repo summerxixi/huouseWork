@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/pet2_main.dir/main.cpp.o -o pet2_main  libpet2.a 

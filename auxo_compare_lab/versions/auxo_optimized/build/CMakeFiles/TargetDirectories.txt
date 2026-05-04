@@ -1,0 +1,4 @@
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_optimized/build/CMakeFiles/pet2.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_optimized/build/CMakeFiles/pet2_main.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_optimized/build/CMakeFiles/edit_cache.dir
+/home/ltf/AI/aHouseWork/auxo_compare_lab/versions/auxo_optimized/build/CMakeFiles/rebuild_cache.dir

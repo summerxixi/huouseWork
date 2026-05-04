@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpet2.a CMakeFiles/pet2.dir/src/pet.cpp.o CMakeFiles/pet2.dir/src/petnode.cpp.o CMakeFiles/pet2.dir/src/block.cpp.o CMakeFiles/pet2.dir/src/auxo.cpp.o CMakeFiles/pet2.dir/tests/block_test.cpp.o CMakeFiles/pet2.dir/tests/offcial_test1.cpp.o CMakeFiles/pet2.dir/tests/official_test2.cpp.o CMakeFiles/pet2.dir/tests/official_test3.cpp.o CMakeFiles/pet2.dir/tests/official_test4.cpp.o
+/usr/bin/ranlib libpet2.a

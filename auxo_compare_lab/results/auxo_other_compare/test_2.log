@@ -1,0 +1,36 @@
+The parameters are shown as below:
+test: 2 width: 100 cols: 4 candiNum: 16 fpl: 16
+Compare mode Test2
+The parameters are shown as below:
+truth_edges: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_edges.txt truth_answer: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_answer.txt cols: 4 candiNum: 16 fpl: 16 width: 100
+Edge checks: 46 total, 0 mismatches
+Out degree checks: 20 total, 0 mismatches
+In degree checks: 20 total, 0 mismatches
+Auxo compare summary:
+  Loaded edges: 50
+  Avg insert time (us): 5.56
+  Fingerprint memory (M): 0.038147
+  Estimated total memory (M): 0.0619965
+	Command being timed: "./main --compare --test 2 -dataset /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/rawdata.txt -edge /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/edgeQueryTest.txt -nodein /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeInQueryTest.txt -nodeout /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeOutQueryTest.txt -truth_edges /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_edges.txt -truth_answer /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_answer.txt"
+	User time (seconds): 0.00
+	System time (seconds): 0.00
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 174
+	Voluntary context switches: 1
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

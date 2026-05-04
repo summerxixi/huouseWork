@@ -1,0 +1,39 @@
+The parameters are shown as below:
+test: 4 width: 100 cols: 4 candiNum: 16 fpl: 16
+Compare mode Test4
+The parameters are shown as below:
+dataset: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/rawdata.txt edge: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/edgeQueryTest.txt nodeIn: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeInQueryTest.txt nodeOut: /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeOutQueryTest.txt result: ../result/lkml.txt cols: 4 candiNum: 16 fpl: 16 width: 100
+Edge queries from /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/edgeQueryTest.txt: total=242976 found=242976 correct=242970
+  Total query time (us): 441589 average per query (us): 1.81742
+Node in-degree queries from /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeInQueryTest.txt: total=25212 found=25212 correct=25110
+  Total query time (us): 1152021 average per query (us): 45.6934
+Node out-degree queries from /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeOutQueryTest.txt: total=25089 found=25089 correct=24999
+  Total query time (us): 1683142 average per query (us): 67.0869
+Auxo compare summary:
+  Loaded edges: 1096440
+  Avg insert time (us): 1.80572
+  Fingerprint memory (M): 1.83781
+  Estimated total memory (M): 3.14954
+	Command being timed: "./main --compare --test 4 -dataset /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/rawdata.txt -edge /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/edgeQueryTest.txt -nodein /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeInQueryTest.txt -nodeout /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/nodeOutQueryTest.txt -truth_edges /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_edges.txt -truth_answer /home/ltf/AI/aHouseWork/auxo_compare_lab/shared_data/truth_answer.txt"
+	User time (seconds): 5.17
+	System time (seconds): 0.04
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1031
+	Voluntary context switches: 8
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 56048
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
